@@ -1,5 +1,17 @@
 # Synthesis AI Research Platform
 
+**[▶ Demo video (4½ min, 24 MB download)](https://github.com/raunakkumar2005/Synthesis/raw/main/demo/synthesis-demo.mp4)**
+
+![Synthesis landing page](docs/screenshots/landing.png)
+
+| Every cited claim is checked against its source | Drafts are checked for contradicted claims |
+| --- | --- |
+| ![A report with a claim open beside the quotation that supports it](docs/screenshots/claim-check.png) | ![A draft check showing one contradicted and one partly supported sentence](docs/screenshots/draft-check.png) |
+| **Evidence table across papers** | **Map of where papers disagree** |
+| ![A table of each paper's method, sample and main finding](docs/screenshots/evidence-table.png) | ![Three positions on one question, each with a quotation from its paper](docs/screenshots/disagreement-map.png) |
+
+**Built with** React 19, TypeScript, Tailwind CSS, FastAPI, SQLite, PyTorch, Docker and GitHub Actions.
+
 Synthesis is a literature review and research workspace. Start with a research question, search scholarly sources and add your own papers, then generate a report with citations. Use projects to organize research runs, uploaded files, and analyses.
 
 - Check drafts by matching citations to papers and reviewing whether the sources support individual claims.
