@@ -8,10 +8,11 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 
 from .api import analyses, auth, documents, projects, reviews, routes, sharing
 from .api.security import OriginCheck
-from .config import Settings
+from .config import PROJECT_DIR, Settings
 from .services import Services
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -43,6 +44,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     )
     for module in (auth, documents, routes, projects, analyses, reviews, sharing):
         app.include_router(module.router)
+    # Serve the built frontend, if present. Must come after the API routes.
+    dist = PROJECT_DIR / "dist"
+    if dist.is_dir():
+        app.mount("/", StaticFiles(directory=dist, html=True), name="site")
     return app
 
 
