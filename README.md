@@ -1,8 +1,8 @@
 # Synthesis AI Research Platform
 
-**[▶ Demo video (4½ min, 24 MB download)](https://github.com/raunakkumar2005/Synthesis/raw/main/demo/synthesis-demo.mp4)**
+**[▶ Watch the demo video (4½ min)](https://youtu.be/AoQMDLbAcyA)**
 
-![Synthesis landing page](docs/screenshots/landing.png)
+[![Synthesis landing page](docs/screenshots/landing.png)](https://youtu.be/AoQMDLbAcyA)
 
 | Every cited claim is checked against its source | Drafts are checked for contradicted claims |
 | --- | --- |
