@@ -1,0 +1,15 @@
+{
+  "title": "Synthesis | Literature Review & Research Workspace",
+  "description": "Find scholarly papers, review evidence alongside its sources, and build cited research reports with Synthesis, a workspace for students and researchers.",
+  "openGraph": {
+    "image": "social-card.png",
+    "imageAlt": "Synthesis. Research with the evidence in view."
+  },
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
